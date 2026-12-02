@@ -6,9 +6,7 @@
 //
 // Leave both empty to run in local-only demo mode (no sign-in, data stays on this device).
 
-
 export const CONFIG = {
   SUPABASE_URL: "https://nmhcffeaijcvxsgjnfzj.supabase.co",
-  SUPABASE_ANON_KEY: "sb_publishable_w8WSowwyZN4tIFkoIFgPPA_WfYj0OBQ",
+  SUPABASE_ANON_KEY: "sb_publishable_w8WSowwyZN4tIFkoIFgPPA_WfYj0OBQ", // publishable (public) key
 };
-
