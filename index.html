@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TRACE — Your life. Searchable.</title>
+<meta name="description" content="TRACE captures notes, ideas, links, screenshots, voice and files — and makes all of it searchable, connected and synced across your devices.">
+<meta name="theme-color" content="#0a0612">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TRACE">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="boot" class="boot">
+  <img src="icon.svg" alt="" width="72" height="72">
+  <div class="boot-word">TRACE<span>.</span></div>
+  <div class="boot-sub" id="boot-sub">Your life. Searchable.</div>
+</div>
+
+<div id="auth" class="auth" hidden></div>
+
+<div id="app" hidden>
+  <aside class="side" id="side"></aside>
+  <div class="main-col">
+    <header class="topbar" id="topbar"></header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+  <nav class="tabbar" id="tabbar"></nav>
+  <button id="fab" class="fab" data-act="capture" aria-label="Capture a memory"></button>
+</div>
+
+<div id="sheet-root"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<noscript><p style="padding:24px;color:#fff">TRACE needs JavaScript.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

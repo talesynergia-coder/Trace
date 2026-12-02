@@ -1,0 +1,5 @@
+# Minimal Supabase CLI config so `supabase functions deploy ask` works from this repo.
+project_id = "trace"
+
+[functions.ask]
+verify_jwt = true
