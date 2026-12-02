@@ -8,5 +8,5 @@
 
 export const CONFIG = {
   SUPABASE_URL: "https://nmhcffeaijcvxsgjnfzj.supabase.co/rest/v1/",       // e.g. "https://abcdxyzcompany.supabase.co"
-  SUPABASE_ANON_KEY: "sb_publishable_w8WSowwyZN4tIFkoIFgPPA_WfYj0OBQ",  // e.g. "eyJhbGciOi..."
+  SUPABASE_ANON_KEY: "w8WSowwyZN4tIFkoIFgPPA_WfYj0OBQ",  // e.g. "eyJhbGciOi..."
 };
